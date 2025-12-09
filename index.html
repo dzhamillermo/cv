@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Портфолио – Джамиль Фархутдинов</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="container header-content">
+        <div class="profile">
+            <img src="img/photo.jpg" alt="Фото" class="avatar">
+            <div>
+                <h1>Джамиль Фархутдинов</h1>
+                <p class="subtitle">DevOps-инженер</p>
+                <p class="location">Город: <strong>Уфа</strong> • Возраст: <span id="age"></span></p>
+                <p>Email: <a href="mailto:dzhamil_f@mail.ru">dzhamil_f@mail.ru</a></p>
+            </div>
+        </div>
+        <button id="themeToggle" class="btn-outline">Светлая / тёмная тема</button>
+    </div>
+</header>
+
+<main class="container">
+    <section id="about" class="card">
+        <h2>О себе</h2>
+        <p>
+            Занимаюсь автоматизацией инфраструктуры, контейнеризацией и CI/CD. Имеется успешный опыт внедрений различных
+            продуктов и решений в разных регионах РФ. Есть небольшой опыт руководства отделом.
+        </p>
+    </section>
+
+    <section id="experience" class="card">
+        <h2>Опыт работы</h2>
+        <ul class="timeline">
+            <li>
+                <div class="timeline-header">
+                    <span class="timeline-title">DevOps-инженер</span>
+                    <span class="timeline-dates">август 2023 – декабрь 2025</span>
+                </div>
+                <div class="timeline-company">ООО «Цифровые виртуальные ассистенты»</div>
+                <p class="timeline-text">
+                    - Настройка и управление Docker-контейнерами<br>
+                    - Поддержка серверов на базе Linux (Ubuntu, Debian, Astra, CentOS, ALT)<br>
+                    - Написание скриптов на Bash, Lua и Python<br>
+                    - Автоматизация процессов развертывания и конфигурации систем с помощью Ansible<br>
+                    - Управление веб-серверами Nginx<br>
+                    - Управление версиями кода и CI/CD процессами с использованием Git и GitLab<br>
+                    - Внедрение систем мониторинга и оповещения с использованием Prometheus, Grafana, Node Exporter и Zabbix<br>
+                    - Настройка сервисов Redis, Nats, RabbitMQ для обеспечения поддержки веб-приложений<br>
+                    - Реализация высокодоступных и отказоустойчивых систем с использованием HAProxy, Keepalived, Patroni и Consul<br>
+                    - Настройка и управление телефонии с помощью ВАТС Freeswitch<br>
+                </p>
+            </li>
+            <li>
+                <div class="timeline-header">
+                    <span class="timeline-title">Помощник системного администратоа</span>
+                    <span class="timeline-dates">апрель 2020 – август 2021</span>
+                </div>
+                <div class="timeline-company">АО «Уфанет»</div>
+                <p class="timeline-text">
+                    - Администрирование Linux-серверов, настройка виртуализации (Proxmox, VMware)<br>
+                    - Базовая поддержка сетевой инфраструктуры
+                </p>
+            </li>
+        </ul>
+    </section>
+
+    <section id="stack" class="card">
+        <h2>Стек технологий</h2>
+        <div class="tags">
+            <span class="tag tag-devops">Linux</span>
+            <span class="tag tag-devops">Docker</span>
+            <span class="tag tag-devops">GitLab CI/CD</span>
+            <span class="tag tag-devops">Ansible</span>
+            <span class="tag tag-devops">NGINX</span>
+            <span class="tag tag-devops">Proxmox</span>
+            <span class="tag tag-devops">VMware</span>
+            <span class="tag tag-devops">Zabbix</span>
+            <span class="tag tag-devops">Sentry</span>
+            <span class="tag">Python</span>
+            <span class="tag">Bash</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Redis</span>
+            <span class="tag">FreeSWITCH</span>
+        </div>
+    </section>
+
+    <section id="education" class="card">
+        <h2>Образование</h2>
+        <ul class="list">
+            <li>
+                <strong>Магистратура, «Прикладная информатика»</strong><br>
+                Институт математики, информатики и робототехники (ИМИРТ)<br>
+                <span class="muted">Годы обучения: 2024 – 2026</span>
+            </li>
+            <li>
+                <strong>Бакалавриат, «Прикладная информатика»</strong><br>
+                Институт математики, информатики и робототехники (ИМИРТ)<br>
+                <span class="muted">Год окончания: 2024</span>
+            </li>
+        </ul>
+    </section>
+
+    <section id="courses" class="card">
+        <h2>Курсы и дополнительное обучение</h2>
+        <ul class="list">
+            <li>
+                <strong>Курс «DevOps для эксплуатации и разработки»</strong> — Яндекс.Практикум<br>
+                <span class="muted">Год окончания: 2025</span>
+            </li>
+        </ul>
+    </section>
+
+    <section id="contacts" class="card">
+        <h2>Контакты</h2>
+        <ul class="contacts-list">
+            <li><strong>Email:</strong> <a href="mailto:dzhamil_f@mail.ru">dzhamil_f@mail.ru</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/dzhamillermo" target="_blank">github.com/dzhamillermo</a></li>
+            <li><strong>Telegram:</strong> @dzhamil_f</li>
+        </ul>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        <p>© <span id="year"></span> Джамиль Фархутдинов. Все права защищены.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
